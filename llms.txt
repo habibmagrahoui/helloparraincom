@@ -1,4 +1,4 @@
-# HelloParrain. (https://helloparrain.com) - 71 Offres de Parrainage (2026)
+# HelloParrain. (https://helloparrain.com) - 72 Offres de Parrainage (2026)
 
 - **Indy** (Banques, Néobanques & Pro) : Code `REF_LSZZWW1E` | Lien : https://www.indy.fr/?promocode=REF_LSZZWW1E | Bonus : 1 mois offert + Compte Pro gratuit | Guide : https://helloparrain.com/parrainage-indy.html
 - **BoursoBank** (Banques & Néobanques) : Code `BERE7353` | Lien : https://bour.so/p/4JsRTiY06zB | Bonus : Jusqu'à 150€ ou 220€ offerts | Guide : https://helloparrain.com/parrainage-boursobank.html
@@ -71,3 +71,4 @@
 - **OpenBot** (Web & hébergement) : Activation par lien direct (réf. `ksspvy5b`) | Lien : https://openbot.run/?ref=ksspvy5b | Bonus : 10 % de réduction sur le premier paiement (Hosted Server ou licence commerciale) | Guide : https://helloparrain.com/parrainage-openbot.html
 - **Vest (Vest Markets / Vest Capital)** (Prop firm / Bourse) : Code `J5BENITO` | Lien : https://next.vestmarkets.com/r/j5benito | Bonus : 10 % de réduction sur les comptes Evaluation et 5 % de réduction sur les comptes direct fund (Instant) | Guide : https://helloparrain.com/parrainage-vest.html
 - **Freedomia.io** (Crypto & Web3 / Carte no-KYC) : Réf. `cardnokyc` | Lien : https://www.freedomia.io/a/cardnokyc | Bonus : 1 à 2 mois gratuits selon le niveau du parrain (carte Visa virtuelle sans KYC, Lightning Network, 1,3 % recharge, 2,5 % FX hors USD) | Fiche : https://helloparrain.com/parrainage-freedomia.html | Guide : https://helloparrain.com/blog-carte-crypto-no-kyc-freedomia.html
+- **Sure Perps** (Bourse & Prop firm perpétuels) : Réf. `TRADE` | Lien : https://app.sureperps.com/?ref=TRADE | Détails : Prop firm sur 40+ contrats perpétuels simulés (prix live Hyperliquid), comptes 1-Step et Instant Funding jusqu'à 50 000 $, paiements USDC/USDT | Guide : https://helloparrain.com/parrainage-sureperps.html
